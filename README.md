@@ -12,7 +12,7 @@ This repo requires python>=3.13 and a GPU. Please install the dependencies via `
 
 ## Data
 
-Please download the data from Google Drive (link to be added) and put it under `data/` in this repo. It contains the six tasks we use (Banking77, CLINC150, GSM-Symbolic, MiniCheck, Tablebench and Chemistry) and the teacher responses for every query. We cache the teacher responses so that you can run all experiments without access to the Gemini API.
+Please download the data from [lil-lab/adaptive_cascade_data](https://huggingface.co/datasets/lil-lab/adaptive_cascade_data) and put it under `data/` in this repo. It contains the six tasks we use (Banking77, CLINC150, GSM-Symbolic, MiniCheck, Tablebench and Chemistry) and the teacher responses for every query. We cache the teacher responses so that you can run all experiments without access to the Gemini API.
 
 ## Running Experiments
 
